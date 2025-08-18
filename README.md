@@ -1,7 +1,3 @@
-<<<<<<< HEAD
-# odin-landing-page
-This landing page project from The Odin Project features a clean and simple design to showcase a product or service. It includes a clear headline, engaging images, and a call-to-action. The layout is created using basic CSS techniques to ensure easy alignment and readability.
-=======
 # Odin Landing Page  
 
 This is a **simple, clean, and responsive landing page project** built as part of [The Odin Project](https://www.theodinproject.com) curriculum.  
@@ -38,13 +34,11 @@ odin-landing-page/
 ├── styles.css # CSS styles for the project
 └── README.md # Documentation
 
-
-
 ---
 
 ## 📦 Installation & Usage  
 
 1. Clone the repository:  
+
    ```bash
    git clone https://github.com/Hemant-Ballia/odin-landing-page.git
->>>>>>> 52fd1f1 (Initial commit)
